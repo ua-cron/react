@@ -17,7 +17,7 @@
     "cron generator",
     "quartz cron"
   ],
-  "homepage": "https://recron.emptyui.com",
+  "homepage": "https://github.com/ua-cron/react/tree/main/docs",
   "sideEffects": false,
   "bugs": {
     "url": "https://github.com/ua-cron/react/issues"
